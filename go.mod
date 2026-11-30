@@ -1,14 +1,14 @@
 module github.com/sagernet/sing-geoip
 
-go 1.25.5
+go 1.26.0
 
 require (
 	github.com/google/go-github/v45 v45.2.0
 	github.com/maxmind/mmdbwriter v1.2.0
 	github.com/oschwald/geoip2-golang v1.13.0
 	github.com/oschwald/maxminddb-golang v1.13.1
-	github.com/sagernet/sing v0.9.7-0.20261125120655-610c8699131b
-	github.com/sagernet/sing-box v1.14.5
+	github.com/sagernet/sing v0.9.7-0.20261127131305-db09250ecaed
+	github.com/sagernet/sing-box v1.14.6
 )
 
 require (
@@ -21,6 +21,6 @@ require (
 	golang.org/x/mod v0.38.0 // indirect
 	golang.org/x/net v0.58.0 // indirect
 	golang.org/x/sync v0.22.0 // indirect
-	golang.org/x/sys v0.47.0 // indirect
+	golang.org/x/sys v0.49.0 // indirect
 	golang.org/x/tools v0.48.0 // indirect
 )
