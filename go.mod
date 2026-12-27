@@ -8,7 +8,7 @@ require (
 	github.com/oschwald/geoip2-golang v1.13.0
 	github.com/oschwald/maxminddb-golang v1.13.1
 	github.com/sagernet/sing v0.9.7-0.20261215065025-7151e5119da6
-	github.com/sagernet/sing-box v1.14.10
+	github.com/sagernet/sing-box v1.14.11
 )
 
 require (
